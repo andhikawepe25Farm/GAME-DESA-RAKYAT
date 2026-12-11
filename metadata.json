@@ -1,0 +1,6 @@
+{
+  "name": "Desa Berkarya",
+  "description": "Game interaktif bergaya Toca Boca bertema desa tradisional Indonesia bebas kendaraan dengan kustomisasi karakter, 3 pilihan rumah, 4 zona peta desa, dan Informasi Pagi dari Kepala Desa.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
